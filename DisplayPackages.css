@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f7f7f7;
+    box-sizing: border-box;
+}
+
+:root {
+    --clr1: #ffc956;
+    --clr2: #ffffff;
+    --clr3: #ff4949;
+    --clr4: #ff9900;
+    --clr5: #ff5326;
+    --clr6: #068dff;
+    --rupee-symbol: '₹';
+}
+
+.top-bar {
+    padding: 21px;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--clr1);
+    position: relative;
+    z-index: 0;
+}
+
+.top-bar div {
+    background: transparent;
+}
+
+.top-bar div input, #guests {
+    width: 175px;
+    height: 30px;
+    background-color: var(--clr2);
+    font-weight: 400;
+    opacity: 50%;
+    border: none;
+    outline: none;
+    padding: 10px 15px;
+    border-radius: 15px;
+}
+
+input[type="date"] {
+    color: brown;
+}
+
+input::placeholder {
+    color: brown;
+    font-size: 18px;
+}
+
+#searchBtn {
+    height: 40px;
+    width: 175px;
+    border-radius: 50px;
+    border: none;
+    outline: none;
+    background-image: linear-gradient(to right, var(--clr3), var(--clr4));
+    color: #ffffff;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-size: large;
+}
+
+#searchBtn:hover {
+    background-image: linear-gradient(to right, #e4a318, #e4a318);
+}
+
+#close-btn {
+    border: none;
+    outline: none;
+    background: var(--clr1);
+    color: brown;
+    top: 10px;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.imagebanner {
+    height: 150px;
+}
